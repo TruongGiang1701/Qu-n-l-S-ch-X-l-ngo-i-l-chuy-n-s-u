@@ -1,0 +1,12 @@
+com\example\bookmanagement\exceptions\BookNotFoundException.class
+com\example\bookmanagement\exceptions\InvalidPublicationYearException.class
+com\example\bookmanagement\BookManagementApplication.class
+com\example\bookmanagement\controller\BookController.class
+com\example\bookmanagement\exceptions\ErrorResponse.class
+com\example\bookmanagement\exceptions\BaseLibraryException.class
+com\example\bookmanagement\model\Book.class
+com\example\bookmanagement\exceptions\DuplicateIsbnException.class
+com\example\bookmanagement\exceptions\GlobalExceptionHandler.class
+com\example\bookmanagement\exceptions\BookNotAvailableException.class
+com\example\bookmanagement\service\BookService.class
+com\example\bookmanagement\service\InMemoryBookService.class
